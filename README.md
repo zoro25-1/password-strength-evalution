@@ -51,8 +51,3 @@ Tested using:
 
 
 ---
-
-## 📤 Submission
-GitHub Repo: [Your GitHub Link Here]
-
-Submitted via internship portal before 10:00 PM.
